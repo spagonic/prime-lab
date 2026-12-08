@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "team-memory": {
+      "command": "python",
+      "args": [
+        "C:/temp/AI-KIT/team-memory-mcp/server.py"
+      ],
+      "env": {
+        "TEAM_MEMORY_GIT_URL": "https://github.com/spagonic/prime-team-memory.git",
+        "TEAM_MEMORY_BRANCH": "main",
+        "TEAM_MEMORY_AUTHOR": "Alice Win"
+      }
+    }
+  }
+}

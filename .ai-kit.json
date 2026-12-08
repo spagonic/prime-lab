@@ -1,0 +1,31 @@
+{
+  "project_name": "prime-lab",
+  "author": "Alice Win",
+  "harnesses": [
+    "antigravity",
+    "claude",
+    "copilot",
+    "codex",
+    "cursor"
+  ],
+  "enable_ltm": true,
+  "enable_enterprise_docs": true,
+  "enable_caveman": true,
+  "caveman_level": "full",
+  "enable_team_mcp": true,
+  "team_memory_git_url": "https://github.com/spagonic/prime-team-memory.git",
+  "team_memory_branch": "main",
+  "team_memory_subdir": "",
+  "write_mcp_json": true,
+  "mcp_server_path": "C:/temp/AI-KIT/team-memory-mcp/server.py",
+  "create_backup": true,
+  "migrate_hybrid": true,
+  "cleanup_legacy": false,
+  "ai_kit_version": "1.1.0",
+  "resource_hashes": {
+    "ltm/bin/ltm.py": "0a8bc2f481a39f6d",
+    "ltm/bin/ltm_web.py": "38ee979c79c7a311",
+    "scripts/backup.py": "a614b3b11734c9f2",
+    "docs/ltm-operations.md": "e486236ad529a003"
+  }
+}
